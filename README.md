@@ -6,9 +6,9 @@ Computer Information Systems student at European University Cyprus, interested i
 
 [Explore the repository](https://github.com/30Gbla/Dignity-Centre-Management-System.C-) · [Development timeline](https://github.com/30Gbla/Dignity-Centre-Management-System.C-#project-timeline)
 
-**Started March 2026 · Current milestone: Version 2.0, Stage 4 (December 2026)**
+**Early prototype: February 2024 · Current repository: March 2026 · Current milestone: Version 2.0, Stage 4 (December 2026)**
 
-A C++ and SQLite educational prototype inspired by the challenge of managing paper-based client records at a community centre. The project has evolved through four development stages:
+A C++ and SQLite educational prototype inspired by the challenge of managing paper-based client records at a community centre. An earlier C++ file-management prototype was first committed in February 2024; its original files are kept privately. The current repository has evolved through four development stages:
 
 | Stage | Development milestone |
 | --- | --- |
