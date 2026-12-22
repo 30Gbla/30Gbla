@@ -24,7 +24,7 @@ The evidence includes successful and rejected inputs, staff permission restricti
 ## Other projects
 
 ### [iGrow Sierra Leone](https://github.com/30Gbla/iGrow-Sierra-Leone-)
-A responsive agricultural marketplace front-end prototype with product search, filters and a demonstration enquiry flow. [Live demo](https://30gbla.github.io/iGrow-Sierra-Leone-/iGrowSierraLeone_Standalone.html)
+Two original web-development coursework versions: a responsive HTML/CSS/JavaScript website and a C# ASP.NET Web Forms application with administrator/user access. [Version 1 live demo](https://30gbla.github.io/iGrow-Sierra-Leone-/version-1-static/) · [Version 2 source](https://github.com/30Gbla/iGrow-Sierra-Leone-/tree/main/version-2-aspnet)
 
 ### [Personal website](https://github.com/30Gbla/A-personal-multi-page-website-built-with-HTML-and-CSS.ccps)
 A responsive, multi-page site built with HTML and CSS.
@@ -35,3 +35,4 @@ A ROBOTC project that uses sensor input to navigate and detect colours.
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/salieu-gbla-9443441b8/)
+
